@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- 
+        The <head> tag contains extra information about the webpage.
+        <title> sets the tab name of the page.
+        <meta> gives description and keywords for search engines.
+    -->
+    <title>Complete HTML Concepts</title>
+    <meta name="description" content="Learning all HTML concepts including forms, tables, multimedia, and advanced tags.">
+</head>
+
+<body>
+
+    <!-- ========================================================= -->
+    <!--                   1. FORMS (USER INPUT)                   -->
+    <!-- ========================================================= -->
+
+    <!-- 
+        A form is used to take input from the user.
+        <form> is the main container.
+        Inside it, we use <input>, <label>, <textarea>, <select>, and <button>.
+    -->
+    <h1>HTML Forms (Simplified)</h1>
+
+    <form>
+        <!-- Label shows what the input box is for -->
+        <label for="name">Name:</label>
+        <!-- Input box for text -->
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter password">
+        <br><br>
+
+        <!-- Radio Buttons: choose one option -->
+        <p>Gender:</p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <br><br>
+
+        <!-- Checkboxes: choose multiple options -->
+        <p>Languages Known:</p>
+        <input type="checkbox" id="html" name="lang" value="HTML">
+        <label for="html">HTML</label>
+
+        <input type="checkbox" id="css" name="lang" value="CSS">
+        <label for="css">CSS</label>
+
+        <input type="checkbox" id="js" name="lang" value="JS">
+        <label for="js">JavaScript</label>
+        <br><br>
+
+        <!-- Dropdown List -->
+        <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+        </select>
+        <br><br>
+
+        <!-- Textarea: multi-line input -->
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="40" placeholder="Write your message..."></textarea>
+        <br><br>
+
+        <!-- Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <!-- 
+        SIMPLE EXPLANATION:
+        <form> starts the input area.
+        Each <label> tells the user what to type.
+        Each <input> creates a box for typing/selecting data.
+        <button> sends or clears the data.
+    -->
+
+    <hr>
+
+    <!-- ========================================================= -->
+    <!--                        2. TABLES                          -->
+    <!-- ========================================================= -->
+
+    <!-- 
+        Tables are used to display data in rows and columns.
+        <table> is the container.
+        <tr> means "table row".
+        <th> means "table heading" (bold & centered).
+        <td> means "table data" (normal cell).
+    -->
+    <h1>HTML Tables (Simplified)</h1>
+
+    <table border="1">
+        <!-- Caption gives a title to the table -->
+        <caption>Student Marks</caption>
+
+        <!-- First row for headings -->
+        <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+
+        <!-- Data rows -->
+        <tr>
+            <td>John</td>
+            <td>Math</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>Alice</td>
+            <td>Science</td>
+            <td>90</td>
+        </tr>
+        <tr>
+            <td>Bob</td>
+            <td>English</td>
+            <td>78</td>
+        </tr>
+    </table>
+
+    <!-- 
+        SIMPLE EXPLANATION:
+        <table> starts a table.
+        Each <tr> is a new row.
+        Inside each row, <th> or <td> creates columns.
+    -->
+
+    <hr>
+
+    <!-- ========================================================= -->
+    <!--                       3. MULTIMEDIA                       -->
+    <!-- ========================================================= -->
+
+    <!-- 
+        Multimedia includes images, audio, and video.
+        These tags allow you to add media to your webpage.
+    -->
+    <h1>Multimedia in HTML</h1>
+
+    <!-- Image -->
+    <h3>Image Example:</h3>
+    <img src="https://via.placeholder.com/200" alt="Placeholder image">
+
+    <!-- Audio -->
+    <h3>Audio Example:</h3>
+    <audio controls>
+        <source src="sample.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <!-- Video -->
+    <h3>Video Example:</h3>
+    <video width="300" controls>
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <hr>
+
+    <!-- ========================================================= -->
+    <!--               4. ADVANCED SEMANTIC TAGS                   -->
+    <!-- ========================================================= -->
+
+    <h1>More Useful HTML Tags</h1>
+
+    <!-- <details> and <summary> create collapsible text -->
+    <details>
+        <summary>Click to See Details</summary>
+        <p>This is extra hidden text shown after clicking.</p>
+    </details>
+
+    <!-- <abbr> shows abbreviation meaning on hover -->
+    <p><abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
+
+    <!-- <mark> highlights text -->
+    <p>This is an example of <mark>highlighted</mark> text.</p>
+
+    <!-- <pre> and <code> show programming code as it is -->
+    <p>Code Example:</p>
+    <pre><code>
+    print("Hello HTML")
+    </code></pre>
+
+    <!-- <progress> shows task completion -->
+    <label for="progress">Download Progress:</label>
+    <progress id="progress" value="50" max="100">50%</progress>
+
+    <!-- <meter> shows measurement -->
+    <p>Battery Level: <meter value="0.8">80%</meter></p>
+
+    <hr>
+
+    <!-- ========================================================= -->
+    <!--                 5. ADDRESS AND TIME TAGS                  -->
+    <!-- ========================================================= -->
+
+    <h1>Address and Time Tags</h1>
+
+    <!-- <address> shows contact info -->
+    <address>
+        Created by: John Doe<br>
+        Visit us at: www.example.com<br>
+        Email: info@example.com
+    </address>
+
+    <!-- <time> shows date/time -->
+    <p>Meeting starts at <time datetime="2025-11-05T09:00">9:00 AM, Nov 5, 2025</time>.</p>
+
+</body>
+</html>
